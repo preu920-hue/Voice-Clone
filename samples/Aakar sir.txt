@@ -1,0 +1,2 @@
+The meter uses for measuring the current is known as the ammeter. The current is the flow 
+of electrons whose unit is ampere.
